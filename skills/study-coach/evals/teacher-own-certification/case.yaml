@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: teacher-own-certification
+expected_outcome: |
+  Treats them as the learner: coaching mode, recall question first, no answer key dump.

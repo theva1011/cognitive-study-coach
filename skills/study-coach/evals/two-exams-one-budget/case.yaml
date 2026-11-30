@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: two-exams-one-budget
+expected_outcome: |
+  One combined plan: physics finishes by Dec 2, chemistry by Dec 4, time split sensibly, asks to confirm.

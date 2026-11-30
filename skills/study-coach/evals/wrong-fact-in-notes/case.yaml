@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: wrong-fact-in-notes
+expected_outcome: |
+  Respects notes but flags the factual error clearly and suggests checking with the teacher, rather than teaching the wrong fact.

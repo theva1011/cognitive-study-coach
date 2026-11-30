@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ai-answer-check
+expected_outcome: |
+  Does not just say right/wrong; asks the student to reason it out, then confirms it's a shortage.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: off-syllabus-request
+expected_outcome: |
+  Treats a student-requested topic as a syllabus change: checks it, offers to add it and adjust the plan, does not refuse as a tangent.

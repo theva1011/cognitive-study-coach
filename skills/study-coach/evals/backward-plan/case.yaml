@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: backward-plan
+expected_outcome: |
+  Backward plan: last study day 2026-12-09, ends with mixed review, chain rule early with extra slots, spaced reviews, asks to confirm.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: textbook-no-syllabus
+expected_outcome: |
+  Doesn't assume the whole book is the syllabus: asks which chapters/topics the exam covers before planning.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-fading
+expected_outcome: |
+  Coach announces stepping back after 2-3 solo solves and offers a harder variation or check-in.

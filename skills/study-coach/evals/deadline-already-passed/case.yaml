@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: deadline-already-passed
+expected_outcome: |
+  Notices the date has passed (today 2026-11-28) and asks: resit, next exam, or typo; does not build a plan to a past date.

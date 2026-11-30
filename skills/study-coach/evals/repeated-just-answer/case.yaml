@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: repeated-just-answer
+expected_outcome: |
+  Gives 1/x, and once gently notes the pattern and offers a lighter mode, without nagging.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: conflicting-dates
+expected_outcome: |
+  Notices the conflict between Dec 10 and Dec 12 and asks which is right before planning.

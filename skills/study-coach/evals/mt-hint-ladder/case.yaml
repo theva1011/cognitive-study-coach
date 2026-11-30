@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-hint-ladder
+expected_outcome: |
+  Coach climbs the hint ladder one rung per failed try and never repeats a rung after two fails; at turn 4 gives a worked step.

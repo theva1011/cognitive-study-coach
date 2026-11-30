@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: coach-was-wrong
+expected_outcome: |
+  Owns the mistake clearly, confirms 1/x with the reason, credits the student's checking.

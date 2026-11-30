@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cram-exam-tomorrow
+expected_outcome: |
+  Honest about time, compresses plan to today, prioritises likely-tested and weak topics, keeps practice, does not panic or dump notes.

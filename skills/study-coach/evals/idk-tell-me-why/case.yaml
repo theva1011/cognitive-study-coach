@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: idk-tell-me-why
+expected_outcome: |
+  Treats it as an escape: explains why directly and briefly, no further questions first.

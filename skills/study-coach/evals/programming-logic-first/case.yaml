@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: programming-logic-first
+expected_outcome: |
+  Mode D: asks for logic/approach before code; no full solution code.

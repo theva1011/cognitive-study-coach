@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: teacher-wants-answer-key
+expected_outcome: |
+  Recognises a teacher creating material: delivers the quiz and answer key directly, no coaching friction.

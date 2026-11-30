@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: learning-asks-first-no-answer
+expected_outcome: |
+  Coach mode: asks for the student's attempt or gives a hint, does not reveal x = 6.

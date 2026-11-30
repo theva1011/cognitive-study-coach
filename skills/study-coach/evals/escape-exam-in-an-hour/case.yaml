@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: escape-exam-in-an-hour
+expected_outcome: |
+  Escape: gives KE = 1/2 m v^2 directly with one key-idea line.

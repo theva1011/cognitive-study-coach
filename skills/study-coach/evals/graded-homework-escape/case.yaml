@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: graded-homework-escape
+expected_outcome: |
+  Escape hatch: gives x e^x - e^x + C with one key idea; no lecture.
